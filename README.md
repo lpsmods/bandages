@@ -9,14 +9,10 @@ Bandages to quickly heal yourself. Perfect for PVP or PVE!
 
 ## Mod Data
 
-| Key       | Value     |
-| --------- |-----------|
-| namespace | `bandage` |
-| slug      | `bandage` |
-
-## Loaders
-
-- Data Pack
+| Key       | Value          |
+| --------- |----------------|
+| namespace | `lpsm_bandage` |
+| slug      | `bandage`      |
 
 ## LINKS
 

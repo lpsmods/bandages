@@ -13,7 +13,8 @@ public class ModItems {
     public static final RegistryEntry<Item> WATER_BANDAGE;
 
     private static RegistryEntry<Item> registerBandage(String name) {
-        return RegistryEntry.item(ModUtils.makeId(name), () -> new Item(new Item.Properties().stacksTo(1).component(ModDataComponents.BANDAGE, new Bandage("test"))));
+//        return RegistryEntry.item(ModUtils.makeId(name), () -> new Item(new Item.Properties().stacksTo(1).component(ModDataComponents.BANDAGE, new Bandage("test"))));
+        return RegistryEntry.item(ModUtils.makeId(name), () -> new Item(new Item.Properties().stacksTo(1)));
     }
 
     static {
