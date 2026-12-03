@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "bandage:item/water_bandage"
+    "model": "lpsm_bandage:item/nether_bandage"
   }
 }

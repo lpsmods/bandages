@@ -12,7 +12,7 @@ public class ModCreativeTab {
     public static final RegistryEntry<CreativeModeTab> MAIN;
 
     static {
-        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("bandages"), builder -> {
+        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("lpsm_bandage"), builder -> {
             builder.title(Component.translatable("itemGroup."+ Constants.MOD_ID));
             builder.icon(() -> {
                 return new ItemStack(ModItems.BANDAGE.get());

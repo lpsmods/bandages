@@ -1,0 +1,11 @@
+{
+    "item.bandage.use": {
+        "sounds": [
+            "lpsm_bandage:item/bandage/bandage1",
+            "lpsm_bandage:item/bandage/bandage2",
+            "lpsm_bandage:item/bandage/bandage3",
+            "lpsm_bandage:item/bandage/bandage3"
+        ],
+        "subtitle": "subtitles.item.bandage.use"
+    }
+}

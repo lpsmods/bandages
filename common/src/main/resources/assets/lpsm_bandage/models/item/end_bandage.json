@@ -1,0 +1,6 @@
+{
+	"parent": "lpsm_bandage:item/template_bandage",
+	"textures": {
+		"texture": "lpsm_bandage:item/end_bandage"
+	}
+}

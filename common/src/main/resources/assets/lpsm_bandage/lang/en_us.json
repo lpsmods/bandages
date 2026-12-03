@@ -1,0 +1,14 @@
+{
+  "itemGroup.lpsm_bandage": "Bandage",
+  "lpsm_bandage.offhand_item": "There cannot be an item in your offhand!",
+  "subtitles.item.lpsm_bandage.use": "Bandage wraps",
+  "item.bandage": "Bandage",
+  "item.lpsm_bandage.bandage": "Bandage",
+  "item.lpsm_bandage.lpsm_bandage.desc": "Click and hold until fully charged to use.",
+  "item.lpsm_bandage.nether_bandage": "Nether Bandage",
+  "item.lpsm_bandage.nether_lpsm_bandage.desc": "Click and hold until fully charged to use.",
+  "item.lpsm_bandage.end_bandage": "End Bandage",
+  "item.lpsm_bandage.end_lpsm_bandage.desc": "Click and hold until fully charged to use.",
+  "item.lpsm_bandage.water_bandage": "Water Bandage",
+  "item.lpsm_bandage.water_lpsm_bandage.desc": "Click and hold until fully charged to use."
+}

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "bandage:item/end_bandage"
+    "model": "lpsm_bandage:item/water_bandage"
   }
 }
