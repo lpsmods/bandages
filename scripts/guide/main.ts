@@ -1,4 +1,4 @@
-import { Pages } from "@lpsmods/mc-utils";
+import { Pages } from "@lpsmods/mc-common";
 import { changelogs } from "./changelogs";
 import { items } from "./items";
 
